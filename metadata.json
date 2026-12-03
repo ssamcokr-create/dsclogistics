@@ -1,0 +1,6 @@
+{
+  "name": "DSC 설비·TOOL 글로벌 물류 통합 관리시스템",
+  "description": "수출·수입 설비 TOOL 현황 관리표, 26년 해상운임 및 RFQ 관리표, 실시간 수출 설비 현황 대시보드",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
